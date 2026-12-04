@@ -1,0 +1,1 @@
+print("Day01 of Coding,\nI Said Hello to screen,\nIt said hello back.")
